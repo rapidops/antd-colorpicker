@@ -32,7 +32,7 @@
   "author": "Igor Gaponov (gapon2401)",
   "license": "MIT",
   "dependencies": {
-    "antd": "^4.20.1",
+    "antd": "5.5.0",
     "prop-types": "^15.8.1",
     "react-color": "^2.19.3",
     "tinycolor2": "^1.4.2"
@@ -60,6 +60,6 @@
     "react-dom": "^18.0.0",
     "ts-jest": "^28.0.0",
     "tslib": "^2.4.0",
-    "typescript": "^4.6.4"
+    "typescript": "4.9.5"
   }
 }

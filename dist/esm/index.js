@@ -1,2 +1,2 @@
-import Colorpicker from './components/Colorpicker';
-export { Colorpicker, };
+import ColorPicker from './components/Colorpicker';
+export { ColorPicker };
